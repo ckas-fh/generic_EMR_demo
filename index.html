@@ -1,0 +1,437 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Genetic Testing EMR Integration Demo</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="min-h-screen bg-gray-50">
+  <div id="root">
+    <div class="min-h-screen bg-gray-50">
+      <!-- Strategy Tab (default) -->
+      <div id="strategy-tab" class="tab-content">
+        <div class="p-6">
+          <div class="max-w-6xl mx-auto">
+            <!-- Header -->
+            <div class="bg-teal-700 text-white rounded-lg p-8 mb-8">
+              <h1 class="text-3xl font-bold mb-4">Genetic Testing EMR Integration Strategy</h1>
+              <p class="text-xl mb-4">Product Analysis - Innovation Roadmap</p>
+              <div class="bg-teal-600 rounded-lg p-4">
+                <p>Strategic assessment of current EMR capabilities and proposed innovations to accelerate growth in the precision oncology market</p>
+              </div>
+            </div>
+
+            <!-- Key Stats -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-2">
+              <div class="bg-white rounded-lg p-6 text-center border">
+                <div class="text-3xl font-bold text-teal-600 mb-2">
+                  52%<span class="align-super text-xs font-normal">1</span>
+                </div>
+                <div class="text-gray-600">YoY ctDNA oncology test growth in U.S. (Q1 '25)</div>
+              </div>
+
+              <div class="bg-white rounded-lg p-6 text-center border">
+                <div class="text-3xl font-bold text-teal-600 mb-2">
+                  $874M<span class="align-super text-xs font-normal">2</span>
+                </div>
+                <div class="text-gray-600">
+                  U.S. MRD testing market (2024) <br> projected to grow to $2B by 2033
+                </div>
+              </div>
+
+              <div class="bg-white rounded-lg p-6 text-center border">
+                <div class="text-3xl font-bold text-teal-600 mb-2">
+                  >40%<span class="align-super text-xs font-normal">3</span>
+                </div>
+                <div class="text-gray-600">U.S. oncologists who have ordered ctDNA testing</div>
+              </div>
+            </div>
+
+            <!-- Footnotes -->
+            <div class="text-xs text-gray-500 max-w-3xl mx-auto text-center mt-2 space-y-1 leading-tight">
+              <div>¹ ctDNA U.S. oncology test volume grew 52% YoY in Q1 2025 — representative industry growth metrics.</div>
+              <div>² U.S. MRD testing market estimated at $873.66M in 2024, projected to reach $2.02B by 2033 - market analysis.</div>
+              <div>³ ">40% of U.S. oncologists have ordered ctDNA testing" - representative industry adoption metrics.</div>
+            </div>
+
+            <!-- Key Finding -->
+            <div class="bg-white rounded-lg border p-6 mb-8">
+              <div class="bg-amber-50 border-l-4 border-amber-400 p-6">
+                <h2 class="text-xl font-semibold mb-3">Key Finding</h2>
+                <p class="mb-4">While many companies have established EMR integration and intelligent patient education for women's health, there is a gap in decision support for high-growth oncology products (ctDNA monitoring / comprehensive genomic profiling).</p>
+                <div class="bg-white p-4 rounded-lg border">
+                  <h3 class="font-semibold mb-2">Recommended Solution</h3>
+                  <p>Extend AI assistant models to oncology workflows and create a "Same-Sample Intelligence Platform" that integrates comprehensive genomic profiling + ctDNA monitoring into unified treatment and monitoring plans.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Solutions -->
+            <div class="bg-white rounded-lg border mb-8">
+              <div class="bg-teal-600 text-white px-6 py-4 rounded-t-lg">
+                <h2 class="text-2xl font-semibold">Proposed Innovation Solutions</h2>
+              </div>
+              <div class="p-6 space-y-6">
+                <div class="border-l-4 border-teal-400 pl-6">
+                  <h3 class="text-xl font-semibold mb-2">1. Same-Sample Intelligence Platform™</h3>
+                  <p class="text-gray-600 mb-4">Intelligent integration of comprehensive genomic profiling + ctDNA monitoring from a single tissue sample</p>
+                  <div class="bg-teal-50 p-4 rounded-lg">
+                    <p class="text-sm">Automated treatment + monitoring plans, personalized pathways, reduced cognitive load</p>
+                  </div>
+                </div>
+                <div class="border-l-4 border-blue-400 pl-6">
+                  <h3 class="text-xl font-semibold mb-2">2. AI Assistant for Oncology</h3>
+                  <p class="text-gray-600 mb-4">Extend virtual assistant to ctDNA monitoring / genomic profiling workflows</p>
+                  <div class="bg-blue-50 p-4 rounded-lg">
+                    <p class="text-sm">Result interpretation, treatment suggestions, clinical trial matching</p>
+                  </div>
+                </div>
+                <div class="border-l-4 border-orange-400 pl-6">
+                  <h3 class="text-xl font-semibold mb-2">3. Predictive Monitoring Intelligence</h3>
+                  <p class="text-gray-600 mb-4">Proactive alerts and outcome predictions based on ctDNA trends</p>
+                  <div class="bg-orange-50 p-4 rounded-lg">
+                    <p class="text-sm">Models for recurrence risk, monitoring schedules, early warning alerts</p>
+                  </div>
+                </div>
+
+                <div class="text-xs text-gray-500">
+                  <span class="font-semibold">Integration note:</span> Orders and results can flow via FHIR APIs and HL7 v2 (ORM/ORU) to support structured genomic + MRD data exchange in major EMRs.
+                </div>
+              </div>
+            </div>
+
+            <!-- CTA -->
+            <div class="bg-teal-600 text-white rounded-lg p-8 text-center">
+              <h2 class="text-2xl font-bold mb-4">See These Innovations in Action</h2>
+              <p class="mb-6">The following EMR mockups show how these innovations could work in real clinical workflows.</p>
+              <button onclick="showTab('ordering')" class="bg-white text-teal-600 px-8 py-3 rounded-lg font-semibold hover:bg-teal-50">
+                Explore EMR Integration Mockups →
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Ordering Tab -->
+      <div id="ordering-tab" class="tab-content hidden">
+        <!-- Epic Header -->
+        <div class="bg-slate-800 text-white p-4">
+          <div class="flex justify-between">
+            <div class="flex space-x-4">
+              <div class="text-xl font-semibold">Epic</div>
+              <div class="text-sm opacity-90">Orders • Laboratory</div>
+            </div>
+            <div class="text-sm">Dr. Sarah Martinez, MD | Oncology Dept</div>
+          </div>
+        </div>
+
+        <!-- Patient Banner -->
+        <div class="bg-gray-100 border-b p-4">
+          <div class="flex flex-wrap gap-4">
+            <span class="font-semibold">Johnson, Michael R</span>
+            <span class="text-gray-600">DOB: 03/15/1968 (Age: 55)</span>
+            <span class="text-gray-600">MRN: 78945612</span>
+            <span class="bg-red-100 text-red-800 px-2 py-1 rounded text-sm">Stage IIIA Lung Adenocarcinoma</span>
+          </div>
+        </div>
+
+        <div class="p-6">
+          <h1 class="text-2xl font-semibold mb-6">Laboratory Order Entry</h1>
+
+          <!-- Tests -->
+          <div class="bg-white border rounded-lg">
+            <div class="bg-teal-600 text-white px-6 py-4 rounded-t-lg">
+              <h2 class="text-xl font-semibold">Precision Oncology Testing</h2>
+              <p class="text-xs text-teal-100 mt-1">Integrated via FHIR-based ordering and HL7 v2 results for real-time decision support</p>
+            </div>
+
+            <div class="p-6">
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                <!-- CGP Test -->
+                <div class="border-2 border-teal-500 bg-teal-50 rounded-lg p-5">
+                  <div class="flex justify-between mb-3">
+                    <div>
+                      <h3 class="font-semibold text-lg">Genomic Profiler</h3>
+                      <p class="text-sm text-gray-600">Comprehensive Genomic Profiling</p>
+                    </div>
+                    <div class="text-xs text-gray-500">CPT: 81455</div>
+                  </div>
+                  <p class="text-sm mb-3">Identifies actionable mutations and treatment options</p>
+                  <div class="text-xs text-gray-600">
+                    <div>Sample: FFPE Tissue Block</div>
+                    <div>TAT: 10-14 business days</div>
+                  </div>
+                </div>
+
+                <!-- ctDNA Test -->
+                <div class="border-2 border-teal-500 bg-teal-50 rounded-lg p-5">
+                  <div class="flex justify-between mb-3">
+                    <div>
+                      <h3 class="font-semibold text-lg">ctDNA Monitor</h3>
+                      <p class="text-sm text-gray-600">ctDNA Molecular Residual Disease</p>
+                    </div>
+                    <div class="text-xs text-gray-500">CPT: 81479</div>
+                  </div>
+                  <p class="text-sm mb-3">Personalized ctDNA monitoring for recurrence detection</p>
+                  <div class="text-xs text-gray-600">
+                    <div>Sample: FFPE Tissue + Blood</div>
+                    <div>TAT: 7-10 business days</div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Innovation -->
+              <div class="bg-green-50 border-2 border-teal-400 rounded-lg p-6 mb-6 relative">
+                <div class="absolute -top-3 -right-3 bg-teal-600 text-white px-3 py-1 rounded-full text-sm font-bold">
+                  INNOVATION
+                </div>
+                <h3 class="text-lg font-semibold mb-2">Same-Sample Intelligence Platform™</h3>
+                <p class="mb-4">Clinical decision support that automatically creates integrated treatment + monitoring plans from a single tissue sample.</p>
+                <div class="bg-teal-50 border border-teal-200 rounded-lg p-4">
+                  <h4 class="font-semibold mb-2">Smart Clinical Recommendations</h4>
+                  <div class="text-sm space-y-1">
+                    <div>✓ "Based on EGFR+ status: <span class="font-semibold">Consider</span> Osimertinib; monitor with ctDNA every 8 weeks"</div>
+                    <div>✓ "Patient profile matches 3 clinical trials for combination therapy"</div>
+                    <div>✓ "<span class="italic">Conceptual</span> - Predicted recurrence risk (e.g., 'Low') based on mutation profile"</div>
+                  </div>
+                  <div class="text-xs text-gray-500 mt-2">Concept feature - not a current ctDNA report output</div>
+                </div>
+              </div>
+
+              <!-- Order Summary -->
+              <div class="border-t pt-6">
+                <div class="flex justify-between">
+                  <div>
+                    <h4 class="font-semibold mb-2">Order Summary</h4>
+                    <div class="text-sm space-y-1">
+                      <div>✓ Genomic Profiler - Comprehensive Genomic Profiling</div>
+                      <div>✓ ctDNA Monitor - ctDNA MRD Monitoring</div>
+                      <div class="text-xs text-teal-600 font-medium">Same-Sample Intelligence Platform enabled</div>
+                    </div>
+                  </div>
+                  <button class="px-6 py-2 bg-teal-600 text-white rounded-md">
+                    Place Order
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Patient Tab -->
+      <div id="patient-tab" class="tab-content hidden">
+        <!-- Patient Portal Header -->
+        <div class="bg-white shadow-sm">
+          <div class="max-w-6xl mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+              <div class="flex items-center space-x-4">
+                <div class="text-2xl font-bold text-teal-600">MyChart</div>
+                <div class="text-sm text-gray-600">Test Results</div>
+              </div>
+              <div class="flex items-center space-x-4 text-sm text-gray-600">
+                <span>Michael Johnson</span>
+                <span>|</span>
+                <span>DOB: 03/15/1968</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="max-w-6xl mx-auto p-6">
+          <div class="mb-1">
+            <h1 class="text-3xl font-bold text-gray-900 mb-2">Your Cancer Test Results</h1>
+            <p class="text-gray-600">Results from your tissue sample collected on July 15, 2025</p>
+          </div>
+          <div class="text-xs text-gray-500 mb-6">Data received via HL7 ORU^R01 and mapped to FHIR Genomics Observations for structured display.</div>
+
+          <!-- Results Overview -->
+          <div class="bg-white rounded-lg shadow-sm border mb-8">
+            <div class="bg-gradient-to-r from-teal-500 to-blue-500 text-white p-6">
+              <h2 class="text-2xl font-semibold mb-2">Your Comprehensive Cancer Analysis</h2>
+              <p class="text-teal-100">Two tests from one tissue sample to guide your treatment and monitoring</p>
+            </div>
+
+            <div class="p-6">
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Genomic Profiler explanation -->
+                <div class="border-l-4 border-teal-500 pl-6">
+                  <h3 class="text-xl font-semibold text-gray-900 mb-3">
+                    Your Tumor's Genetic Profile (Genomic Profiler)
+                  </h3>
+                  <div class="space-y-4">
+                    <div class="bg-teal-50 p-4 rounded-lg">
+                      <h4 class="font-semibold text-teal-900 mb-2">What we found:</h4>
+                      <p class="text-teal-800 text-sm mb-3">
+                        Your tumor has specific genetic changes that may be targeted with personalized treatments.
+                      </p>
+                      <div class="space-y-3">
+                        <div class="bg-white p-3 rounded border">
+                          <div class="flex justify-between items-center mb-1">
+                            <span class="font-medium">EGFR Gene Change</span>
+                            <span class="text-xs bg-teal-200 text-teal-800 px-2 py-1 rounded">Treatable</span>
+                          </div>
+                          <p class="text-sm text-gray-700">An FDA-approved medication (Osimertinib) is commonly used for certain EGFR-positive lung cancers.</p>
+                        </div>
+                        <div class="bg-white p-3 rounded border">
+                          <div class="flex justify-between items-center mb-1">
+                            <span class="font-medium">KRAS Gene Change</span>
+                            <span class="text-xs bg-blue-200 text-blue-800 px-2 py-1 rounded">Targeted Options</span>
+                          </div>
+                          <p class="text-sm text-gray-700">A targeted therapy (Sotorasib) may be effective for certain KRAS G12C–mutated lung cancers.</p>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="bg-blue-50 p-4 rounded-lg">
+                      <h4 class="font-semibold text-blue-900 mb-2">What this means for your treatment:</h4>
+                      <ul class="text-blue-800 text-sm space-y-1">
+                        <li>• Your doctor can consider treatments designed for your tumor type</li>
+                        <li>• Targeted treatments may work better than standard chemotherapy</li>
+                        <li>• You may be eligible for clinical trials with promising new treatments</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- ctDNA Monitor explanation -->
+                <div class="border-l-4 border-blue-500 pl-6">
+                  <h3 class="text-xl font-semibold text-gray-900 mb-3">
+                    Your Personalized Monitoring Plan (ctDNA Monitor)
+                  </h3>
+                  <div class="space-y-4">
+                    <div class="bg-blue-50 p-4 rounded-lg">
+                      <h4 class="font-semibold text-blue-900 mb-2">How we'll monitor you:</h4>
+                      <p class="text-blue-800 text-sm mb-3">
+                        We created a personalized "fingerprint" of your tumor to track in your blood over time.
+                      </p>
+
+                      <div class="bg-white p-4 rounded border">
+                        <div class="text-center mb-3">
+                          <div class="text-2xl font-bold text-green-600">Negative — No molecular evidence of disease</div>
+                          <div class="text-sm text-gray-600">Current status (post-surgery)</div>
+                        </div>
+
+                        <div class="grid grid-cols-2 gap-4 text-sm">
+                          <div>
+                            <span class="font-medium">Monitoring method:</span>
+                            <div class="text-gray-700">Simple blood test</div>
+                          </div>
+                          <div>
+                            <span class="font-medium">Test frequency:</span>
+                            <div class="text-gray-700">Every 2 months (example; final schedule set by your care team)</div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="bg-green-50 p-4 rounded-lg">
+                      <h4 class="font-semibold text-green-900 mb-2">Why this helps you:</h4>
+                      <ul class="text-green-800 text-sm space-y-1">
+                        <li>• Can detect cancer returning months before scans would show it</li>
+                        <li>• Simple blood test - no invasive procedures</li>
+                        <li>• Helps your doctor adjust treatment if needed</li>
+                        <li>• Gives you and your care team early warning and peace of mind</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="text-xs text-gray-500 mt-6">Longitudinal ctDNA values are stored as discrete HL7 v2 Observations and surfaced via FHIR APIs for trend analysis.</div>
+            </div>
+          </div>
+
+          <!-- Enhanced Patient Education - Innovation -->
+          <div class="bg-white rounded-lg shadow-sm border mb-8">
+            <div class="bg-gradient-to-r from-orange-500 to-red-500 text-white px-6 py-4 rounded-t-lg relative">
+              <div class="absolute -top-3 -right-3 bg-purple-600 text-white px-3 py-1 rounded-full text-sm font-bold">
+                INNOVATION
+              </div>
+              <h2 class="text-xl font-semibold">Enhanced Patient Education Portal</h2>
+              <p class="text-orange-100 text-sm">Personalized education based on your specific results</p>
+            </div>
+
+            <div class="p-6">
+              <div class="bg-gradient-to-r from-purple-50 to-pink-50 border border-purple-200 rounded-lg p-6">
+                <div class="flex items-start">
+                  <div class="w-12 h-12 bg-purple-500 rounded-full flex items-center justify-center mr-4">
+                    <span class="text-white font-bold text-sm">EDU</span>
+                  </div>
+                  <div class="flex-1">
+                    <h3 class="font-semibold text-purple-900 mb-3">Personalized Learning Modules</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                      <div class="bg-white p-4 rounded-lg border">
+                        <h4 class="font-semibold text-gray-900 mb-2">Understanding Your EGFR Mutation</h4>
+                        <p class="text-sm text-gray-700 mb-3">Interactive guide explaining how your specific genetic change affects treatment options.</p>
+                        <button class="text-purple-600 text-sm font-medium hover:underline">
+                          Start Learning Module →
+                        </button>
+                      </div>
+                      <div class="bg-white p-4 rounded-lg border">
+                        <h4 class="font-semibold text-gray-900 mb-2">Blood Test Monitoring Explained</h4>
+                        <p class="text-sm text-gray-700 mb-3">Learn how ctDNA monitoring tracks your cancer with simple blood tests.</p>
+                        <button class="text-purple-600 text-sm font-medium hover:underline">
+                          Watch Video →
+                        </button>
+                      </div>
+                    </div>
+                    <div class="text-xs text-gray-500 mt-4">Concept: link education via FHIR <code>RelatedArtifact</code> so modules auto-surface based on structured genomic/MRD results.</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Navigation -->
+      <div class="fixed bottom-0 left-0 right-0 bg-white border-t shadow-lg">
+        <div class="max-w-7xl mx-auto px-6 py-4">
+          <div class="flex justify-between items-center">
+            <div class="flex flex-wrap gap-2">
+              <button onclick="showTab('strategy')" id="strategy-btn" class="tab-btn px-6 py-3 rounded-lg font-medium bg-teal-600 text-white">
+                1. Product Strategy
+              </button>
+              <button onclick="showTab('ordering')" id="ordering-btn" class="tab-btn px-6 py-3 rounded-lg font-medium bg-gray-100 text-gray-700 hover:bg-gray-200">
+                2. EMR Ordering
+              </button>
+              <button onclick="showTab('patient')" id="patient-btn" class="tab-btn px-6 py-3 rounded-lg font-medium bg-gray-100 text-gray-700 hover:bg-gray-200">
+                3. Patient Portal
+              </button>
+            </div>
+            <div class="text-sm text-gray-600">
+              Genetic Testing EMR Integration • Portfolio by Caroline Kasman
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pb-20"></div>
+    </div>
+  </div>
+
+  <script>
+    function showTab(tabName) {
+      // Hide all tabs
+      document.querySelectorAll('.tab-content').forEach(tab => {
+        tab.classList.add('hidden');
+      });
+      
+      // Show selected tab
+      document.getElementById(tabName + '-tab').classList.remove('hidden');
+      
+      // Update button styles
+      document.querySelectorAll('.tab-btn').forEach(btn => {
+        btn.classList.remove('bg-teal-600', 'text-white');
+        btn.classList.add('bg-gray-100', 'text-gray-700', 'hover:bg-gray-200');
+      });
+      
+      // Highlight active button
+      document.getElementById(tabName + '-btn').classList.remove('bg-gray-100', 'text-gray-700', 'hover:bg-gray-200');
+      document.getElementById(tabName + '-btn').classList.add('bg-teal-600', 'text-white');
+    }
+  </script>
+</body>
+</html>
